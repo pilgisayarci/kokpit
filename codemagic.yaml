@@ -17,5 +17,10 @@ workflows:
           ./gradlew --no-daemon :app:assembleRelease
 
     artifacts:
+<<<<<<< HEAD
       -"app/build/outputs/apk/release/
 *.apk"
+=======
+      - "app/build/outputs/apk/release/
+      *.apk"
+>>>>>>> 126e4f319cfb6dbdc6d3bcc6cf1b18547b496674
