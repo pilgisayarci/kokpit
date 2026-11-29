@@ -7,13 +7,15 @@ workflows:
       java: 17
 
     scripts:
-      - name: Gradle izinlerini ayarla
+      - name: Gradle Wrapper izinleri
         script: |
           chmod +x gradlew
 
-      - name: Android APK oluştur
+      - name: Android APK derleme
         script: |
-          ./gradlew assembleRelease
+          ./gradlew --no-daemon clean
+          ./gradlew --no-daemon :app:assembleRelease
 
     artifacts:
-      - "**/build/outputs/apk/release/*.apk"
+      - app/build/outputs/apk/release/
+*.apk
